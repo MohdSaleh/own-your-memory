@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 190" role="img" aria-labelledby="t d">
+<title id="t">Deploy your memory — free, about 3 minutes</title>
+<desc id="d">One-click deployment to Vercel with a Neon Postgres database provisioned automatically in your own accounts.</desc>
+<defs>
+<linearGradient id="btn" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#2563eb"/><stop offset=".55" stop-color="#4f46e5"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset=".5" stop-color="#ffffff" stop-opacity=".28"/>
+<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip"><rect x="10" y="10" width="1020" height="170" rx="34"/></clipPath>
+<style>
+text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.ring{animation:ring 2.6s ease-in-out infinite}
+@keyframes ring{0%,100%{opacity:.35}50%{opacity:.95}}
+.sweep{animation:sweep 3.8s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-420px)}55%,100%{transform:translateX(1180px)}}
+.arrow{animation:nudge 2.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+@media(prefers-reduced-motion:reduce){.ring,.sweep,.arrow{animation:none}}
+</style>
+</defs>
+<rect x="4" y="4" width="1032" height="182" rx="38" fill="none" stroke="#6366f1" stroke-width="3" class="ring"/>
+<g clip-path="url(#clip)">
+<rect x="10" y="10" width="1020" height="170" rx="34" fill="url(#btn)"/>
+<rect x="10" y="10" width="1020" height="84" fill="#ffffff" opacity=".05"/>
+<rect x="0" y="-30" width="300" height="260" fill="url(#shine)" transform="skewX(-18)" class="sweep"/>
+</g>
+<!-- Vercel triangle -->
+<path d="M118 58 L168 142 L68 142 Z" fill="#ffffff"/>
+<text x="205" y="98" font-size="47" font-weight="800" letter-spacing="-.5" fill="#ffffff">Deploy your memory</text>
+<text x="207" y="140" font-size="27" font-weight="600" fill="#dbe4ff">Free · about 3 minutes · your own database</text>
+<g class="arrow" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M905 95 H968"/><path d="M938 64 L970 95 L938 126"/>
+</g>
+</svg>

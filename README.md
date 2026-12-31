@@ -3,7 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMohdSaleh%2Fown-your-memory&project-name=own-your-memory&repository-name=own-your-memory&env=ADMIN_ACCESS_CODE%2COWNER_NAME&envDescription=ADMIN_ACCESS_CODE%3A+a+strong+code+only+you+know%2C+used+to+approve+AI+apps.+OWNER_NAME%3A+your+name%2C+shown+on+your+memory+pages.&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22postgres%22%2C%22protocol%22%3A%22storage%22%7D%5D"><img src="https://vercel.com/button" alt="Deploy with Vercel"></a>
+  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMohdSaleh%2Fown-your-memory&project-name=own-your-memory&repository-name=own-your-memory&env=ADMIN_ACCESS_CODE%2COWNER_NAME&envDescription=ADMIN_ACCESS_CODE%3A+a+strong+code+only+you+know%2C+used+to+approve+AI+apps.+OWNER_NAME%3A+your+name%2C+shown+on+your+memory+pages.&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22postgres%22%2C%22protocol%22%3A%22storage%22%7D%5D"><img src="assets/deploy-button.svg" alt="Deploy your memory — free, about 3 minutes, on your own database" width="560"></a>
+</p>
+
+<p align="center"><sub><strong>Free tier on Vercel + Neon</strong> · No connection strings or secrets to manage · Database provisioned in your own accounts</sub></p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/python-3.10%2B-0047ff?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/MCP-remote%20%2B%20stdio-0047ff?style=flat-square" alt="MCP remote and stdio">
   <img src="https://img.shields.io/badge/OAuth-2.1%20%2B%20PKCE-0a7d33?style=flat-square" alt="OAuth 2.1 with PKCE">
@@ -29,6 +34,10 @@ New AI tools and frontier models arrive every few months. Yet each new tool ofte
 Your current tool feels intelligent partly because of **memory**: your role, projects, preferences, and past decisions, accumulated over time. That memory is trapped inside one company's application. Switching means losing it and teaching the next tool from zero — so you either stay locked in, or start again.
 
 **own-your-memory** moves that memory into your own private database and connects it, via MCP, to ChatGPT, Claude, Gemini, and future tools. Teach once; every tool starts with the same understanding, and each can be judged on capability alone.
+
+<p align="center">
+  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMohdSaleh%2Fown-your-memory&project-name=own-your-memory&repository-name=own-your-memory&env=ADMIN_ACCESS_CODE%2COWNER_NAME&envDescription=ADMIN_ACCESS_CODE%3A+a+strong+code+only+you+know%2C+used+to+approve+AI+apps.+OWNER_NAME%3A+your+name%2C+shown+on+your+memory+pages.&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22postgres%22%2C%22protocol%22%3A%22storage%22%7D%5D"><img src="assets/deploy-button.svg" alt="Deploy your memory — free, about 3 minutes" width="460"></a>
+</p>
 
 <p align="center"><img src="assets/timeline.svg" alt="Timeline: ChatGPT, Claude, Gemini, the next frontier model and whatever launches next keep changing, while one memory you own continues underneath all of them." width="100%"></p>
 
@@ -82,7 +91,9 @@ Built on the [Substrate](https://github.com/danielmiessler/Substrate) entity mod
 
 ## Deployment
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMohdSaleh%2Fown-your-memory&project-name=own-your-memory&repository-name=own-your-memory&env=ADMIN_ACCESS_CODE%2COWNER_NAME&envDescription=ADMIN_ACCESS_CODE%3A+a+strong+code+only+you+know%2C+used+to+approve+AI+apps.+OWNER_NAME%3A+your+name%2C+shown+on+your+memory+pages.&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22postgres%22%2C%22protocol%22%3A%22storage%22%7D%5D)
+<p align="center">
+  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMohdSaleh%2Fown-your-memory&project-name=own-your-memory&repository-name=own-your-memory&env=ADMIN_ACCESS_CODE%2COWNER_NAME&envDescription=ADMIN_ACCESS_CODE%3A+a+strong+code+only+you+know%2C+used+to+approve+AI+apps.+OWNER_NAME%3A+your+name%2C+shown+on+your+memory+pages.&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22postgres%22%2C%22protocol%22%3A%22storage%22%7D%5D"><img src="assets/deploy-button.svg" alt="Deploy your memory — free, about 3 minutes" width="520"></a>
+</p>
 
 | Step | What happens | You do |
 | --- | --- | --- |
@@ -408,6 +419,12 @@ Only the applications you approve, and only within the domains you select. New a
 - [ ] Expanded category registry support
 
 ---
+
+<p align="center"><strong>Ready when you are.</strong></p>
+
+<p align="center">
+  <a href="https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMohdSaleh%2Fown-your-memory&project-name=own-your-memory&repository-name=own-your-memory&env=ADMIN_ACCESS_CODE%2COWNER_NAME&envDescription=ADMIN_ACCESS_CODE%3A+a+strong+code+only+you+know%2C+used+to+approve+AI+apps.+OWNER_NAME%3A+your+name%2C+shown+on+your+memory+pages.&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22postgres%22%2C%22protocol%22%3A%22storage%22%7D%5D"><img src="assets/deploy-button.svg" alt="Deploy yours — free, about 3 minutes" width="440"></a>
+</p>
 
 <p align="center"><em>Models will keep changing. Tools will come and go.<br>
 Every frontier model you try next year will be a stranger — unless your memory is already there, waiting for it.<br>
