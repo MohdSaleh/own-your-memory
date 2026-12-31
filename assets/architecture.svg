@@ -7,7 +7,7 @@
 @media(prefers-color-scheme:dark){.bg{fill:#0d1117}.ink{fill:#f0f6fc}.mut{fill:#9fb3c8}.card{fill:#161b26;stroke:#26314a}}</style></defs>
 <rect class="bg" width="1200" height="430" rx="28"/>
 <text x="56" y="64" font-size="30" font-weight="800" class="ink">Architecture</text>
-<text x="56" y="94" font-size="16" class="mut">Hosted apps use remote MCP + OAuth. Local agents use stdio. Same store semantics.</text>
+<text x="56" y="94" font-size="16" class="mut">Hosted applications use remote MCP + OAuth. Local agents use stdio. Identical store semantics.</text>
 <rect class="card" x="56" y="128" width="238" height="56" rx="16"/>
 <circle cx="90" cy="156" r="9" fill="#10a37f"/><text x="112" y="163" font-size="17" font-weight="700" class="ink">ChatGPT</text>
 <path d="M294 156 C 380 156, 400 238, 472 238" fill="none" stroke="#2f6bff" stroke-width="2.5" class="dash" opacity=".75"/><rect class="card" x="56" y="200" width="238" height="56" rx="16"/>
@@ -30,7 +30,7 @@
 <path d="M974 182 v34 c0 7 18 13 40 13 s40-6 40-13 v-34 M974 199 c0 7 18 13 40 13 s40-6 40-13" fill="none" stroke="#2f6bff" stroke-width="3"/>
 <text x="1014" y="262" font-size="19" font-weight="800" class="ink" text-anchor="middle">Your Neon Postgres</text>
 <text x="1014" y="290" font-size="14.5" class="mut" text-anchor="middle">entities · links · provenance</text>
-<text x="1014" y="314" font-size="14.5" font-weight="700" fill="#2f6bff" text-anchor="middle">you own the data</text>
+<text x="1014" y="314" font-size="14.5" font-weight="700" fill="#2f6bff" text-anchor="middle">under your ownership</text>
 <rect x="472" y="372" width="672" height="40" rx="20" fill="#2f6bff" opacity=".1"/>
-<text x="808" y="398" font-size="14.5" class="mut" text-anchor="middle">Local mode: same core over stdio + SQLite — identical entity semantics, fully offline.</text>
+<text x="808" y="398" font-size="14.5" class="mut" text-anchor="middle">Local mode: the same core over stdio + SQLite — identical entity semantics, fully offline.</text>
 </svg>

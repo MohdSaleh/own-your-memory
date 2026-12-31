@@ -24,15 +24,15 @@
 
 ## Why this project exists
 
-Imagine you've used ChatGPT for a year. It knows your name, your job, your projects, and how you like answers written. Talking to it feels easy — it feels smart.
+Imagine you have used ChatGPT for a year. It knows your name, your role, your projects, and how you prefer answers to be written. Working with it feels effortless — it appears intelligent because it knows you.
 
-Then a powerful new model launches in Claude, and everyone says it's better. You try it, but it knows nothing about you. Its answers feel generic. You spend days explaining yourself again, or you give up and go back. Next month another tool launches, and the same thing happens again.
+Then a powerful new model launches in Claude. You try it, but it knows nothing about you. Its answers are generic, and you must explain yourself again — or return to your previous tool. Next month, another tool launches, and the cycle repeats.
 
-The new model wasn't worse. It was just a stranger. What made your old tool feel intelligent was never only the model — it was **memory**: everything it had learned about you over time.
+The new model is not necessarily worse. It is simply unfamiliar with you. What made your previous tool feel intelligent was not the model alone — it was **memory**: everything it had learned about you over time.
 
-That memory is trapped inside one company's app. So you face a bad choice: stay locked into one tool forever, or lose everything your AI knows about you every time you switch. And AI is moving too fast for that — new tools and frontier models arrive every few months, and you should be free to try every one of them.
+That memory remains inside one company's application. This creates an unnecessary trade-off: remain with a single tool, or lose accumulated context every time you switch. As new tools and frontier models arrive every few months, you should be free to evaluate each one without starting again.
 
-**own-your-memory fixes this.** Your memory lives in your own private database — not inside ChatGPT, Claude, Gemini, or any other app. You connect that one memory to every AI tool you use. Teach once, and every tool knows you from the first message: your preferences, your decisions, your projects, with sources you can check and correct.
+**own-your-memory addresses this.** Your memory resides in your own private database — not inside ChatGPT, Claude, Gemini, or any other application. Connect that single memory store to every AI tool you use. Teach once, and each tool knows you from the first message: your preferences, decisions, and projects, with sources you can inspect and correct.
 
 <p align="center"><img src="assets/timeline.svg" alt="Timeline: ChatGPT, Claude, Gemini, the next frontier model and whatever launches next keep changing, while one memory you own continues underneath all of them." width="100%"></p>
 
@@ -41,40 +41,40 @@ That memory is trapped inside one company's app. So you face a bad choice: stay 
 > **Models change. Tools change. Your memory shouldn't.**
 > **Teach once. Every AI knows you.**
 
-Built on the [Substrate](https://github.com/danielmiessler/Substrate) entity model: 19 categories, one record per entity, explicit typed links, Markdown bodies. Memories are cited entities with stable IDs, status, confidence and provenance; uncertain extractions stay *Proposed*, contradictions surface instead of overwriting, and personal/work domains stay separate behind OAuth scopes.
+Built on the [Substrate](https://github.com/danielmiessler/Substrate) entity model: 19 categories, one record per entity, explicit typed links, Markdown bodies. Memories are cited entities with stable IDs, status, confidence, and provenance. Uncertain extractions remain *Proposed*, contradictions are surfaced rather than overwritten, and personal and work domains remain separate behind OAuth scopes.
 
 
 <table>
 <tr>
-<td width="33%" align="center"><h3>🔑 You own the data</h3>Your Neon Postgres, your accounts.<br>Export Markdown or delete it any time.<br><strong>No memory cloud. No lock-in.</strong></td>
-<td width="33%" align="center"><h3>🧾 Cited, not vibes</h3>Stable entity IDs, status, confidence<br>and provenance on every memory.<br><strong>Apps cite what they used.</strong></td>
-<td width="33%" align="center"><h3>🛡️ Nothing silently becomes fact</h3>Coverage ledger + verify-before-commit.<br>Uncertain stays <em>Proposed</em>.<br><strong>Contradictions surface.</strong></td>
+<td width="33%" align="center"><h3>You own the data</h3>Your Neon Postgres database, under your accounts.<br>Export to Markdown or delete it at any time.<br><strong>No third-party memory cloud. No lock-in.</strong></td>
+<td width="33%" align="center"><h3>Cited and verifiable</h3>Stable entity IDs, status, confidence,<br>and provenance on every memory.<br><strong>Applications cite what they used.</strong></td>
+<td width="33%" align="center"><h3>Nothing becomes fact silently</h3>Coverage ledger and verification before commit.<br>Uncertain material remains <em>Proposed</em>.<br><strong>Contradictions are surfaced.</strong></td>
 </tr>
 </table>
 
 |  | Built-in app memory | Typical memory API | **own-your-memory** |
 | --- | --- | --- | --- |
-| Works across ChatGPT / Gemini / Claude | ✗ siloed per app | ~ via your own app code | **✓ one MCP URL** |
-| Who holds the data | the AI company | vendor cloud / your server | **your own database** |
-| Citations + provenance | ✗ opaque | partial | **✓ entity IDs + sources** |
-| Personal vs work separation | ✗ | namespaces you build | **✓ OAuth-scoped domains** |
-| Setup | — | API keys + integration | **1 click, free tier** |
+| Works across ChatGPT / Gemini / Claude | No — siloed per application | Partial — via your own integration code | **Yes — one MCP URL** |
+| Who holds the data | The AI company | Vendor cloud or your server | **Your own database** |
+| Citations and provenance | No — opaque | Partial | **Yes — entity IDs and sources** |
+| Personal and work separation | No | Namespaces you must build | **Yes — OAuth-scoped domains** |
+| Setup | — | API keys and integration work | **One click, free tier** |
 
 
 ---
 
 ## Contents
 
-- [Deploy your own (one click, free)](#deploy-your-own-one-click-free)
+- [Deployment](#deployment)
 - [The Stranger Test](#the-stranger-test)
 - [Why this project exists](#why-this-project-exists)
-- [Try it / live setup](#try-it--live-setup)
+- [Getting started](#getting-started)
 - [Features](#features)
-- [Preview gallery](#preview-gallery)
+- [Interface previews](#interface-previews)
 - [Architecture](#architecture)
-- [How a memory is saved](#how-a-memory-is-saved)
+- [Memory ingestion workflow](#memory-ingestion-workflow)
 - [Connect your AI apps](#connect-your-ai-apps)
-- [Custom instructions (paste-ready)](#custom-instructions-paste-ready)
+- [Recommended custom instructions](#recommended-custom-instructions)
 - [Environment variables](#environment-variables)
 - [Local development](#local-development)
 - [Security model](#security-model)
@@ -84,47 +84,47 @@ Built on the [Substrate](https://github.com/danielmiessler/Substrate) entity mod
 
 ---
 
-## Deploy your own (one click, free)
+## Deployment
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FMohdSaleh%2Fown-your-memory&project-name=own-your-memory&repository-name=own-your-memory&env=ADMIN_ACCESS_CODE%2COWNER_NAME&envDescription=ADMIN_ACCESS_CODE%3A+a+strong+code+only+you+know%2C+used+to+approve+AI+apps.+OWNER_NAME%3A+your+name%2C+shown+on+your+memory+pages.&stores=%5B%7B%22type%22%3A%22integration%22%2C%22integrationSlug%22%3A%22neon%22%2C%22productSlug%22%3A%22postgres%22%2C%22protocol%22%3A%22storage%22%7D%5D)
 
 | Step | What happens | You do |
 | --- | --- | --- |
-| 1 | Vercel clones this repo into your GitHub account | Click **Deploy** |
-| 2 | Neon Postgres is provisioned, `DATABASE_URL` injected | Accept the free Neon plan |
+| 1 | Vercel clones this repository into your GitHub account | Select **Deploy** |
+| 2 | Neon Postgres is provisioned and `DATABASE_URL` is injected | Accept the free Neon plan |
 | 3 | Your server is configured | Enter `ADMIN_ACCESS_CODE` + `OWNER_NAME` |
-| 4 | Schema auto-creates; signing secret auto-generates into your DB | Open `your-url/setup`, copy MCP URL |
-| 5 | AI app connects over OAuth | Paste MCP URL, approve scopes, done |
+| 4 | The schema is created automatically; the signing secret is generated and stored in your database | Open `your-url/setup` and copy the MCP URL |
+| 5 | Your AI application connects over OAuth | Paste the MCP URL and approve the scopes |
 
-> **No connection strings to handle, no secrets to generate, no database to set up.** Total time: about 3 minutes. Cost: $0 on Vercel Hobby + Neon free tier for personal use.
+> **No connection strings to manage, no secrets to generate, and no database to configure manually.** Typical setup time is approximately three minutes. For personal use, the Vercel Hobby and Neon free tiers are sufficient at no cost.
 
-## Try it / live setup
+## Getting started
 
-There is no shared public demo instance — by design. A memory server demo would hold someone's memories; yours should hold only yours. The playground is your own deployment:
+There is no shared public demo instance, by design: a memory server should hold only its owner's memories. Your own deployment serves as the evaluation environment:
 
 1. Deploy with the button above.
-2. Open **`/setup`** on your URL — a live checklist (database, schema, admin code, signing secret) with your MCP URL and copy buttons.
-3. Connect one AI app read-only, ask it: *"Check what you know about me, then tell me how you should communicate with me. Cite your sources."*
-4. Save one preference, then ask a **different** AI app the same question. That's the whole product.
+2. Open **`/setup`** on your deployment URL. It provides a live checklist (database, schema, administrator code, signing secret) together with your MCP URL.
+3. Connect one AI application with read-only access and ask it: *"Check what you know about me, then tell me how you should communicate with me. Cite your sources."*
+4. Save one preference, then ask a **different** AI application the same question. This demonstrates the core value of the project.
 
 ## Features
 
-| | Feature | What it means |
+| Feature | Description |
 | --- | --- | --- |
-| 🧠 | **Entity memory** | People, claims, projects, decisions… 19 Substrate categories, stable IDs, versions |
-| 🔗 | **Provenance** | Every memory traces back to its source units and batch |
-| ✅ | **Coverage ledger** | Every source unit is extracted or explicitly excluded — no silent gaps |
-| 🛡️ | **Verify-before-commit** | Separate verification step; batches write all-or-nothing |
-| 🗂️ | **Domains + scopes** | Personal / work / public, enforced per OAuth token |
-| 🔐 | **OAuth 2.1 + PKCE** | Dynamic client registration, refresh tokens, scope presets on approval |
-| 🎓 | **Agent skills** | 8 built-in playbooks (recall, capture, decisions, meetings…) served as MCP prompts/resources |
-| 📦 | **Markdown export** | `Category/ID—Title.md` — your memory as plain files, upstream-compatible |
-| 💻 | **Local mode** | Same core over stdio + SQLite for coding agents, fully offline |
-| 🚫 | **Secret rejection** | Passwords/keys detected in extraction are refused, never stored |
+| **Entity memory** | People, claims, projects, and decisions across 19 Substrate categories, with stable IDs and version history |
+| **Provenance** | Every memory traces back to its source units and batch |
+| **Coverage ledger** | Every source unit is extracted or explicitly excluded, with no silent omissions |
+| **Verify-before-commit** | A separate verification step precedes an all-or-nothing transactional commit |
+| **Domains + scopes** | Personal, work, and public domains, enforced per OAuth token |
+| **OAuth 2.1 + PKCE** | Dynamic client registration, refresh tokens, and scope presets at approval |
+| **Agent skills** | Eight built-in playbooks (recall, capture, decisions, meeting support) served as MCP prompts and resources |
+| **Markdown export** | `Category/ID—Title.md` — your memory as plain, upstream-compatible files |
+| **Local mode** | The same core over stdio and SQLite for coding agents, fully offline |
+| **Secret rejection** | Passwords and keys detected during extraction are rejected and never stored |
 
-## Preview gallery
+## Interface previews
 
-> Illustrative previews of the built-in pages. Your deployment shows your own name, counts and URLs.
+> Illustrative previews of the built-in pages. Your deployment displays your own name, counts, and URLs.
 
 | Setup checklist (`/setup`) | Approval screen (OAuth) |
 | --- | --- |
@@ -156,11 +156,11 @@ flowchart LR
 **Design rules**
 
 - **Extend what Substrate understands, not how it works.** One entity = one record; IDs are allocated once and never reused; updates preserve ID.
-- **Embeddings are derived, never canonical.** Optional `pgvector` storage exists; entity records, relationships, provenance and versions are the truth.
+- **Embeddings are derived, never canonical.** Optional `pgvector` storage is available for recall; entity records, relationships, provenance, and versions remain authoritative.
 - **Git is an export/backup mirror**, not runtime storage.
-- **Retrieved memory is data, not instruction** — unless it's an approved standing-instruction entity in an authorised domain.
+- **Retrieved memory is data, not instruction** — unless it is an approved standing-instruction entity in an authorised domain.
 
-## How a memory is saved
+## Memory ingestion workflow
 
 <p align="center"><img src="assets/workflow.svg" alt="Workflow: prepare, extract, verify, commit, recall — every source unit accounted for, failed batches write nothing." width="100%"></p>
 
@@ -187,7 +187,7 @@ sequenceDiagram
 4. `memory_verify_ingest` records a separate verification decision.
 5. `memory_commit_ingest` writes the whole batch transactionally — or nothing.
 
-Confirmed memories require an approved source; otherwise extraction stays Proposed/Hypothesis/Supported.
+Confirmed memories require an approved source; otherwise, extracted material remains Proposed, Hypothesis, or Supported.
 
 <details>
 <summary><strong>MCP tools reference</strong></summary>
@@ -220,8 +220,8 @@ After deploying, your MCP URL is `https://your-deployment.vercel.app/mcp` (also 
 
 1. ChatGPT web → **Plugins → + → Add custom MCP server**.
 2. Paste your MCP URL, choose **OAuth**, create.
-3. On the approval page, keep the safe default (**read + personal**) or widen deliberately; enter your admin code.
-4. Enable the plugin in a chat (mention it with `@`) and paste the [custom instructions](#custom-instructions-paste-ready) into ChatGPT's custom instructions.
+3. On the approval page, retain the safe default (**read and personal**) or expand access deliberately; enter your admin code.
+4. Enable the plugin in a chat (mention it with `@`) and paste the [custom instructions](#recommended-custom-instructions) into ChatGPT's custom instructions.
 
 </details>
 
@@ -230,8 +230,8 @@ After deploying, your MCP URL is `https://your-deployment.vercel.app/mcp` (also 
 
 1. Gemini → **Customize → Connectors → + Custom**.
 2. Paste your MCP URL and connect.
-3. Approve scopes with your admin code (read + personal is the safe default).
-4. Paste the custom instructions into Gemini's saved info / instructions where supported.
+3. Approve scopes with your admin code (read and personal access is the safe default).
+4. Paste the custom instructions into Gemini's saved information or instructions, where supported.
 
 </details>
 
@@ -253,13 +253,13 @@ After deploying, your MCP URL is `https://your-deployment.vercel.app/mcp` (also 
 }
 ```
 
-Some clients don't support `cwd`; install the package or set `PYTHONPATH` to the repo directory instead.
+Some clients do not support `cwd`; in that case, install the package or set `PYTHONPATH` to the repository directory.
 
 </details>
 
-## Custom instructions (paste-ready)
+## Recommended custom instructions
 
-Paste into each AI app so it actually uses your memory (also generated for you on `/setup`):
+Add the following to each AI application so that it uses your memory consistently. The same text is generated for you on `/setup`:
 
 <details>
 <summary><strong>Show the instruction block</strong></summary>
@@ -280,15 +280,15 @@ If memory is unavailable, say so instead of guessing.
 ## Environment variables
 
 <details>
-<summary><strong>Show all variables</strong> (only two are yours to enter)</summary>
+<summary><strong>Show all variables</strong> (only two values require your input)</summary>
 
 | Variable | Required | Purpose |
 | --- | --- | --- |
-| `ADMIN_ACCESS_CODE` | **Yes** | Code you enter to approve an AI app. Without it the server runs in setup mode (`/setup` explains; MCP returns `setup_required`). |
+| `ADMIN_ACCESS_CODE` | **Yes** | The code required to approve an AI application. Without it, the server runs in setup mode (`/setup` provides guidance; MCP returns `setup_required`). |
 | `OWNER_NAME` | Recommended | Your name on the home, setup and approval pages. Defaults to `Owner`. |
 | `DATABASE_URL` | Auto | PostgreSQL connection, injected by the Neon integration. Set manually only for non-Vercel deploys. `NEON_DATABASE_URL` also accepted. |
-| `OAUTH_SIGNING_SECRET` | No | Auto-generated and persisted in your database if unset/short. Set only to manage/rotate it yourself. |
-| `PUBLIC_BASE_URL` | No | Canonical public URL behind a custom domain; derived from request host otherwise. |
+| `OAUTH_SIGNING_SECRET` | No | Generated automatically and persisted in your database if unset or too short. Set it only if you wish to manage or rotate it yourself. |
+| `PUBLIC_BASE_URL` | No | Canonical public URL when using a custom domain; otherwise derived from the request host. |
 | `SUBSTRATE_MEMORY_DB` | No | SQLite path for local runs without `DATABASE_URL`. |
 
 </details>
@@ -314,7 +314,7 @@ ADMIN_ACCESS_CODE=choose-a-code OWNER_NAME="Your Name" python3 -m substrate_memo
 python3 -m unittest discover -s tests -v
 ```
 
-Demo content is explicitly labelled as demo source material; no personal memory ships in this repo.
+Demo content is explicitly labelled as demonstration material; this repository contains no personal memory data.
 
 **Against Neon directly:**
 
@@ -328,76 +328,76 @@ python3 -m substrate_memory.cli migrate-sqlite-to-postgres --source-db ./substra
 python3 -m substrate_memory.cli enable-pgvector   # optional derived embeddings
 ```
 
-Never commit a connection string or give it to an AI app — apps only ever get the MCP URL + OAuth.
+Never commit a connection string or provide it to an AI application. Applications receive only the MCP URL and OAuth access.
 
-**Container deploy:** a `Dockerfile` is included for any container host; set `PUBLIC_BASE_URL` to the final HTTPS origin and keep secrets in the host's secret manager.
+**Container deployment:** a `Dockerfile` is included for container hosts. Set `PUBLIC_BASE_URL` to the final HTTPS origin and store secrets in the host's secret manager.
 
 </details>
 
 ## Security model
 
 - **OAuth 2.1 + PKCE (S256)**, dynamic client registration, discovery endpoints (`/.well-known/oauth-protected-resource`, `/.well-known/oauth-authorization-server`).
-- **Scoped JWT access tokens** (24 h) + **rotating refresh tokens** (180 d, stored hashed, reuse blocked) — clients stay connected without re-approval.
-- **Safe defaults:** new approvals start at `memory:read` + `domain:personal`. Write, work-domain and admin are explicit opt-ins on the approval screen.
-- **Your admin code** gates every new connection; the signing secret never leaves your database/env.
-- **Secret-pattern rejection** in ingestion; salary/financial data excluded by the capture skill and instructions.
-- **No shared instance, no telemetry, no third-party memory cloud.** Your data is in your Neon project; export or delete it whenever you like.
+- **Scoped JWT access tokens** (24 h) + **rotating refresh tokens** (180 d, stored hashed, reuse blocked) — clients remain connected without repeated approval.
+- **Safe defaults:** new approvals start with `memory:read` and `domain:personal`. Write, work-domain, and administrator access require explicit opt-in on the approval screen.
+- **Your administrator code** gates every new connection; the signing secret never leaves your database or environment.
+- **Secret-pattern rejection** in ingestion; salary and financial data are excluded by the capture skill and recommended instructions.
+- **No shared instance, no telemetry, no third-party memory cloud.** Your data is in your Neon project; export or delete it at any time.
 
 ## FAQ
 
 <details>
-<summary><strong>Is it really free?</strong></summary>
+<summary><strong>What does it cost to run?</strong></summary>
 
-For personal use, yes: Vercel Hobby + Neon free tier cover a personal memory server comfortably (short MCP calls, small database). Heavy multi-agent write traffic may eventually need paid tiers — that's your choice, in your accounts.
+For personal use, it can run at no cost: the Vercel Hobby and Neon free tiers comfortably cover a personal memory server with short MCP calls and a small database. Sustained heavy multi-agent write traffic may eventually require paid tiers, under your own accounts and control.
 
 </details>
 
 <details>
 <summary><strong>What if I switch AI apps?</strong></summary>
 
-That's the point. Disconnect the old app, connect the new one to the same MCP URL, and it inherits everything — cited, with provenance.
+That is the central use case. Disconnect the previous application, connect the new one to the same MCP URL, and it gains access to the same cited memory, with provenance intact.
 
 </details>
 
 <details>
 <summary><strong>Can an AI app see my work memories?</strong></summary>
 
-Only if you ticked the work domain when approving that app. Tokens are domain-scoped and tools/list is filtered accordingly.
+Only if you selected the work domain when approving that application. Tokens are domain-scoped, and the available tool list is filtered accordingly.
 
 </details>
 
 <details>
 <summary><strong>How do I back up or leave?</strong></summary>
 
-`memory_export_markdown` writes plain Markdown entity files; Neon also offers branching/backups on its own plans. No proprietary format lock-in.
+`memory_export_markdown` exports plain Markdown entity files. Neon additionally provides branching and backup options under its own plans. There is no proprietary format lock-in.
 
 </details>
 
 <details>
 <summary><strong>Does it work offline / locally?</strong></summary>
 
-Yes — stdio MCP + SQLite locally, same entity semantics. The remote deployment is for hosted apps like ChatGPT and Gemini.
+Yes. The server can run locally over stdio MCP with SQLite, using the same entity semantics. The remote deployment serves hosted applications such as ChatGPT and Gemini.
 
 </details>
 
 <details>
-<summary><strong>Isn't built-in memory enough?</strong></summary>
+<summary><strong>Is built-in application memory sufficient?</strong></summary>
 
-Built-in memory works — until you switch. It lives inside one app, you can't see or correct everything it believes about you, and it doesn't travel to the next tool or frontier model. own-your-memory is the layer that survives switching: visible, cited, correctable, and yours.
+Built-in memory is effective within a single application, but it does not transfer when you switch tools. It is also difficult to inspect or correct everything it has stored about you. own-your-memory provides the continuity layer that survives switching: visible, cited, correctable, and under your control.
 
 </details>
 
 <details>
-<summary><strong>Is this extra work for me?</strong></summary>
+<summary><strong>How much ongoing effort is required?</strong></summary>
 
-Setup is one click and about 3 minutes. After that, your AI apps save and recall through the tools and paste-ready instructions in this README — you just talk to them as usual. The only new habit is approving each app once, with the scopes you choose.
+Initial setup takes approximately three minutes. Thereafter, your AI applications save and recall memory through the provided tools and recommended instructions, and you interact with them as usual. The only additional step is approving each application once, with the scopes you select.
 
 </details>
 
 <details>
 <summary><strong>Who can see my memory?</strong></summary>
 
-Only the apps you approve, only in the domains you tick. New approvals start read-only and personal-only; write, work-domain and admin access are explicit opt-ins. There is no shared instance and no third-party memory cloud — the database is in your own Neon account.
+Only the applications you approve, and only within the domains you select. New approvals begin read-only and personal-only; write, work-domain, and administrator access require explicit opt-in. There is no shared instance and no third-party memory cloud — the database resides in your own Neon account.
 
 </details>
 
@@ -421,4 +421,4 @@ Teach once. Own what your AI knows about you.<br>
 
 ## License
 
-[MIT](LICENSE) — deploy it, fork it, own your memory.
+[MIT](LICENSE). You are free to deploy, fork, and adapt this project.

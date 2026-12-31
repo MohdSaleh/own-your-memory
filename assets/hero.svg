@@ -30,9 +30,9 @@ text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <text x="64" y="284" font-size="24" fill="#e6ecff">Teach once. <tspan font-weight="700" fill="#ffffff">Every AI knows you.</tspan></text>
 <text x="64" y="318" font-size="19" fill="#93a5cc">Models change. Your memory shouldn't.</text>
 <g font-size="14.5" font-weight="700">
-<rect x="64" y="348" width="158" height="42" rx="21" fill="url(#accent)"/><text x="143" y="375" fill="#fff" text-anchor="middle">1-click deploy</text>
-<rect x="236" y="348" width="112" height="42" rx="21" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="292" y="375" fill="#dbe6ff" text-anchor="middle">$0 free tier</text>
-<rect x="362" y="348" width="150" height="42" rx="21" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="437" y="375" fill="#dbe6ff" text-anchor="middle">Your Neon DB</text>
+<rect x="64" y="348" width="196" height="42" rx="21" fill="url(#accent)"/><text x="162" y="375" fill="#fff" text-anchor="middle">One-click deployment</text>
+<rect x="274" y="348" width="112" height="42" rx="21" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="330" y="375" fill="#dbe6ff" text-anchor="middle">Free tier</text>
+<rect x="400" y="348" width="156" height="42" rx="21" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="478" y="375" fill="#dbe6ff" text-anchor="middle">Neon database</text>
 </g></g>
 <!-- right glass memory panel -->
 <g class="float">

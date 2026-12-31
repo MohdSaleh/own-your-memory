@@ -13,7 +13,7 @@
 text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 </style></defs><rect width="1200" height="440" rx="28" fill="url(#bg)"/><rect width="1200" height="440" rx="28" fill="url(#grid)"/><ellipse cx="1020" cy="40" rx="400" ry="240" fill="url(#glow1)"/><ellipse cx="160" cy="440" rx="360" ry="220" fill="url(#glow2)"/>
 <text x="64" y="66" font-size="30" font-weight="800" fill="#ffffff">Your memory is the SIM. <tspan fill="url(#accent)">Models are just phones.</tspan></text>
-<text x="64" y="98" font-size="17" fill="#93a5cc">Change the phone, keep your number. Change the AI, keep your memory.</text>
+<text x="64" y="98" font-size="17" fill="#93a5cc">Change the phone, keep your number. Change the AI tool, keep your memory.</text>
 <g transform="rotate(-4 300 280)">
 <path d="M170 170 H400 L452 222 V392 H170 Z" fill="url(#accent)"/>
 <rect x="206" y="232" width="118" height="88" rx="14" fill="#0a1230" opacity=".85"/>
@@ -25,13 +25,13 @@ text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <g><rect x="640" y="152" width="496" height="80" rx="18" fill="#ffffff" opacity=".06" stroke="#10a37f" stroke-opacity=".55"/>
 <circle cx="688" cy="192" r="10" fill="#10a37f"/>
 <text x="716" y="188" font-size="20" font-weight="800" fill="#ffffff">ChatGPT</text>
-<text x="716" y="212" font-size="14" fill="#93a5cc">Knows you from the first message</text>
+<text x="716" y="212" font-size="14" fill="#93a5cc">Context from the first message</text>
 <g transform="rotate(-8 1030 192)"><rect x="958" y="170" width="144" height="44" rx="8" fill="none" stroke="#10a37f" stroke-width="2.5"/><text x="1030" y="198" font-size="14" font-weight="800" letter-spacing="1.5" fill="#10a37f" text-anchor="middle">CONNECTED</text></g></g><g><rect x="640" y="248" width="496" height="80" rx="18" fill="#ffffff" opacity=".06" stroke="#4d8dff" stroke-opacity=".55"/>
 <circle cx="688" cy="288" r="10" fill="#4d8dff"/>
 <text x="716" y="284" font-size="20" font-weight="800" fill="#ffffff">Gemini</text>
-<text x="716" y="308" font-size="14" fill="#93a5cc">Knows you from the first message</text>
+<text x="716" y="308" font-size="14" fill="#93a5cc">Context from the first message</text>
 <g transform="rotate(-8 1030 288)"><rect x="958" y="266" width="144" height="44" rx="8" fill="none" stroke="#4d8dff" stroke-width="2.5"/><text x="1030" y="294" font-size="14" font-weight="800" letter-spacing="1.5" fill="#4d8dff" text-anchor="middle">CONNECTED</text></g></g><g><rect x="640" y="344" width="496" height="80" rx="18" fill="#ffffff" opacity=".06" stroke="#e08a5a" stroke-opacity=".55"/>
 <circle cx="688" cy="384" r="10" fill="#e08a5a"/>
 <text x="716" y="380" font-size="20" font-weight="800" fill="#ffffff">Claude</text>
-<text x="716" y="404" font-size="14" fill="#93a5cc">Knows you from the first message</text>
+<text x="716" y="404" font-size="14" fill="#93a5cc">Context from the first message</text>
 <g transform="rotate(-8 1030 384)"><rect x="958" y="362" width="144" height="44" rx="8" fill="none" stroke="#e08a5a" stroke-width="2.5"/><text x="1030" y="390" font-size="14" font-weight="800" letter-spacing="1.5" fill="#e08a5a" text-anchor="middle">CONNECTED</text></g></g></svg>

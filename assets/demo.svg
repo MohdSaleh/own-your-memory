@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
 <title id="t">Save once, recall everywhere, cited</title>
-<desc id="d">ChatGPT saves a preference as CL-00005 in your database; Gemini and Claude recall it with a citation.</desc>
+<desc id="d">ChatGPT saves a preference as CL-00005 in Your database; Gemini and Claude recall it with a citation.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1024"/><stop offset="1" stop-color="#111c4a"/></linearGradient>
 <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
 <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#fff" opacity=".06"/></pattern>
@@ -20,7 +20,7 @@
 <g><rect x="456" y="80" width="288" height="220" rx="22" fill="url(#acc)"/>
 <rect x="456" y="80" width="288" height="220" rx="22" fill="#ffffff" opacity=".06"/>
 <ellipse cx="600" cy="138" rx="52" ry="16" fill="#ffffff" opacity=".28"/><path d="M548 138 v44 c0 9 23 16 52 16 s52-7 52-16 v-44" fill="#ffffff" opacity=".18"/><path d="M548 160 c0 9 23 16 52 16 s52-7 52-16" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2"/>
-<text x="600" y="232" font-size="21" font-weight="800" fill="#fff" text-anchor="middle">your database</text>
+<text x="600" y="232" font-size="21" font-weight="800" fill="#fff" text-anchor="middle">Your database</text>
 <text x="600" y="258" font-size="14.5" fill="#dbe6ff" text-anchor="middle">entities · links · provenance</text>
 <text x="600" y="282" font-size="13" font-weight="700" letter-spacing="1.6" fill="#ffffff" text-anchor="middle">IN YOUR NEON ACCOUNT</text></g>
 <!-- card 3 recall -->
@@ -32,5 +32,5 @@
 <text x="878" y="244" font-size="15" font-weight="800" fill="#8fb4ff" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">[CL-00005]</text></g>
 <path d="M368 190 H456 M744 190 H832" stroke="#4d8dff" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
 <circle class="dot" cx="368" cy="190" r="10" fill="#8fb4ff"/><circle class="dot" cx="368" cy="190" r="18" fill="#4d8dff" opacity=".3"/>
-<text x="600" y="334" font-size="15" fill="#93a5cc" text-anchor="middle">No app owns your memory. Every app borrows it — with permission, and a citation.</text>
+<text x="600" y="334" font-size="15" fill="#93a5cc" text-anchor="middle">No application owns your memory. Each accesses it with permission, and with a citation.</text>
 </svg>

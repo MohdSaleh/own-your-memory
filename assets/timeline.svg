@@ -24,11 +24,11 @@ text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <circle cx="689" cy="182" r="8" fill="#a78bfa"/><text x="709" y="189" font-size="15" font-weight="800" fill="#93a5cc">2026</text>
 <text x="685" y="222" font-size="17" font-weight="700" fill="#ffffff">Next frontier model</text></g><g><rect x="920" y="150" width="216" height="92" rx="18" fill="#ffffff" opacity=".06" stroke="#ffffff" stroke-opacity=".16"/>
 <circle cx="948" cy="182" r="8" fill="#34d399"/><text x="968" y="189" font-size="15" font-weight="800" fill="#93a5cc">2027</text>
-<text x="944" y="222" font-size="17" font-weight="700" fill="#ffffff">Whatever is next</text></g>
+<text x="944" y="222" font-size="17" font-weight="700" fill="#ffffff">Next generation</text></g>
 <g stroke="#4d8dff" stroke-width="2.5" opacity=".55" class="dash"><path d="M154 242 V300" fill="none"/><path d="M353 242 V300" fill="none"/><path d="M552 242 V300" fill="none"/><path d="M792 242 V300" fill="none"/><path d="M1028 242 V300" fill="none"/></g>
 <rect x="64" y="297" width="1072" height="6" rx="3" fill="url(#accent)"/>
 <circle cx="64" cy="300" r="9" fill="#4d8dff" class="pulse"/><circle cx="1136" cy="300" r="9" fill="#a78bfa" class="pulse"/>
 <rect x="330" y="332" width="540" height="64" rx="20" fill="#0d1738" fill-opacity=".9" stroke="#ffffff" stroke-opacity=".2"/>
-<text x="600" y="360" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">One memory you own, connected to all of them</text>
+<text x="600" y="360" font-size="18" font-weight="800" fill="#ffffff" text-anchor="middle">One memory store, owned by you and connected to all of them</text>
 <text x="600" y="384" font-size="14" fill="#93a5cc" text-anchor="middle">Preferences &#183; decisions &#183; projects &#8212; cited, correctable, yours</text>
 </svg>

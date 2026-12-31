@@ -14,13 +14,13 @@
 <text x="564" y="202" font-size="15" fill="#8a93a6" text-anchor="end">Neon Postgres</text>
 <line x1="58" y1="224" x2="582" y2="224" stroke="#eef1f7"/><circle cx="76" cy="252" r="15" fill="#e6f4ea"/><path d="M69 252 l5 5 l9 -10" fill="none" stroke="#137333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="106" y="258" font-size="17.5" font-weight="600" fill="#0a0a0a">Schema ready</text>
-<text x="564" y="258" font-size="15" fill="#8a93a6" text-anchor="end">auto-created</text>
+<text x="564" y="258" font-size="15" fill="#8a93a6" text-anchor="end">created automatically</text>
 <line x1="58" y1="280" x2="582" y2="280" stroke="#eef1f7"/><circle cx="76" cy="308" r="15" fill="#e6f4ea"/><path d="M69 308 l5 5 l9 -10" fill="none" stroke="#137333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="106" y="314" font-size="17.5" font-weight="600" fill="#0a0a0a">Admin code set</text>
-<text x="564" y="314" font-size="15" fill="#8a93a6" text-anchor="end">only you know it</text>
+<text x="106" y="314" font-size="17.5" font-weight="600" fill="#0a0a0a">Administrator code set</text>
+<text x="564" y="314" font-size="15" fill="#8a93a6" text-anchor="end">known only to you</text>
 <line x1="58" y1="336" x2="582" y2="336" stroke="#eef1f7"/><circle cx="76" cy="364" r="15" fill="#e6f4ea"/><path d="M69 364 l5 5 l9 -10" fill="none" stroke="#137333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="106" y="370" font-size="17.5" font-weight="600" fill="#0a0a0a">Signing secret</text>
-<text x="564" y="370" font-size="15" fill="#8a93a6" text-anchor="end">auto-generated</text>
+<text x="564" y="370" font-size="15" fill="#8a93a6" text-anchor="end">generated automatically</text>
 <line x1="58" y1="392" x2="582" y2="392" stroke="#eef1f7"/><circle cx="76" cy="420" r="15" fill="#e6f4ea"/><path d="M69 420 l5 5 l9 -10" fill="none" stroke="#137333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="106" y="426" font-size="17.5" font-weight="600" fill="#0a0a0a">MCP URL</text>
 <text x="564" y="426" font-size="15" fill="#8a93a6" text-anchor="end">ready to copy</text>
