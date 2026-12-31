@@ -1,27 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-<title id="t">Animated demo: three AI apps sharing one memory</title>
-<desc id="d">ChatGPT saves a preference, Gemini recalls it, Claude cites it by entity ID — all through one owned memory store.</desc>
-<style>.bg{fill:#fff}.ink{fill:#0a0a0a}.mut{fill:#555}.card{fill:#f4f7ff;stroke:#d6e2ff}
-@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.ink{fill:#f0f6fc}.mut{fill:#9fb3c8}.card{fill:#161b26;stroke:#26314a}}
-.dot{animation:travel 6s ease-in-out infinite}@keyframes travel{0%{transform:translate(0,0);opacity:0}8%{opacity:1}30%{transform:translate(430px,0)}45%{transform:translate(430px,0);opacity:1}55%{opacity:0}60%{transform:translate(430px,0);opacity:0}68%{opacity:1}92%{transform:translate(860px,0);opacity:1}100%{transform:translate(860px,0);opacity:0}}
-@media(prefers-reduced-motion:reduce){.dot{animation:none;opacity:1}}</style>
-<rect class="bg" width="1200" height="300" rx="20"/>
-<g font-family='Inter,Helvetica,Arial,sans-serif'>
-<rect class="card" x="40" y="70" width="300" height="150" rx="16"/>
-<text x="64" y="108" font-size="19" font-weight="800" class="ink">ChatGPT saves</text>
-<text x="64" y="142" font-size="16" class="mut">“I prefer short final answers.”</text>
-<rect x="64" y="162" width="180" height="32" rx="16" fill="#0047ff"/><text x="154" y="184" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">CL-00005 · Confirmed</text>
-<rect x="450" y="55" width="300" height="180" rx="16" fill="#0047ff"/>
-<text x="600" y="105" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">your memory</text>
-<text x="600" y="140" font-size="15" fill="#cfe0ff" text-anchor="middle">entities · links · provenance</text>
-<text x="600" y="168" font-size="15" fill="#cfe0ff" text-anchor="middle">personal / work domains</text>
-<text x="600" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">in YOUR database</text>
-<rect class="card" x="860" y="70" width="300" height="150" rx="16"/>
-<text x="884" y="108" font-size="19" font-weight="800" class="ink">Gemini / Claude recall</text>
-<text x="884" y="142" font-size="16" class="mut">Short answer, cited:</text>
-<text x="884" y="170" font-size="16" fill="#0047ff" font-weight="700">[CL-00005]</text>
-</g>
-<path d="M340 145 H450 M750 145 H860" stroke="#0047ff" stroke-width="3" stroke-dasharray="6 8"/>
-<circle class="dot" cx="340" cy="145" r="9" fill="#0047ff"/>
-<text x="600" y="278" font-family='Inter,Helvetica,Arial,sans-serif' font-size="15" class="mut" text-anchor="middle">Save once in one app → every connected AI knows it, with a citation.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+<title id="t">Save once, recall everywhere, cited</title>
+<desc id="d">ChatGPT saves a preference as CL-00005 in your database; Gemini and Claude recall it with a citation.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1024"/><stop offset="1" stop-color="#111c4a"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#fff" opacity=".06"/></pattern>
+<style>text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.dot{animation:tr 7s ease-in-out infinite}@keyframes tr{0%{transform:translate(0,0);opacity:0}7%{opacity:1}32%{transform:translate(408px,0)}46%{transform:translate(408px,0);opacity:1}54%{opacity:0}62%{transform:translate(408px,0);opacity:0}70%{opacity:1}93%{transform:translate(816px,0);opacity:1}100%{transform:translate(816px,0);opacity:0}}
+.glow{animation:g 7s ease-in-out infinite}@keyframes g{0%,45%,100%{opacity:.25}55%,80%{opacity:.85}}
+@media(prefers-reduced-motion:reduce){.dot,.glow{animation:none}}</style></defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/><rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+<text x="600" y="58" font-size="27" font-weight="800" fill="#ffffff" text-anchor="middle">Save once. Recall everywhere. Cited.</text>
+<!-- card 1 chat -->
+<g><rect x="48" y="92" width="320" height="196" rx="20" fill="#ffffff" opacity=".06" stroke="#ffffff" stroke-opacity=".16"/>
+<circle cx="86" cy="130" r="10" fill="#10a37f"/><text x="108" y="137" font-size="17" font-weight="800" fill="#fff">ChatGPT</text>
+<rect x="76" y="156" width="264" height="56" rx="14" fill="#ffffff" opacity=".09"/>
+<text x="94" y="182" font-size="16" fill="#e6ecff">Remember: I prefer</text><text x="94" y="204" font-size="16" fill="#e6ecff">short final answers.</text>
+<rect x="76" y="228" width="196" height="36" rx="18" fill="url(#acc)"/><text x="174" y="252" font-size="14" font-weight="800" fill="#fff" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">CL-00005 · Confirmed</text></g>
+<!-- center db -->
+<g><rect x="456" y="80" width="288" height="220" rx="22" fill="url(#acc)"/>
+<rect x="456" y="80" width="288" height="220" rx="22" fill="#ffffff" opacity=".06"/>
+<ellipse cx="600" cy="138" rx="52" ry="16" fill="#ffffff" opacity=".28"/><path d="M548 138 v44 c0 9 23 16 52 16 s52-7 52-16 v-44" fill="#ffffff" opacity=".18"/><path d="M548 160 c0 9 23 16 52 16 s52-7 52-16" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2"/>
+<text x="600" y="232" font-size="21" font-weight="800" fill="#fff" text-anchor="middle">your database</text>
+<text x="600" y="258" font-size="14.5" fill="#dbe6ff" text-anchor="middle">entities · links · provenance</text>
+<text x="600" y="282" font-size="13" font-weight="700" letter-spacing="1.6" fill="#ffffff" text-anchor="middle">IN YOUR NEON ACCOUNT</text></g>
+<!-- card 3 recall -->
+<g><rect x="832" y="92" width="320" height="196" rx="20" fill="#ffffff" opacity=".06" stroke="#ffffff" stroke-opacity=".16"/>
+<circle cx="870" cy="130" r="10" fill="#4d8dff"/><text x="892" y="137" font-size="17" font-weight="800" fill="#fff">Gemini · Claude</text>
+<text x="860" y="178" font-size="16" fill="#93a5cc">“How should you reply to me?”</text>
+<rect x="860" y="196" width="264" height="56" rx="14" fill="#ffffff" opacity=".09"/>
+<text x="878" y="222" font-size="16" fill="#e6ecff">Short final answers</text>
+<text x="878" y="244" font-size="15" font-weight="800" fill="#8fb4ff" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">[CL-00005]</text></g>
+<path d="M368 190 H456 M744 190 H832" stroke="#4d8dff" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>
+<circle class="dot" cx="368" cy="190" r="10" fill="#8fb4ff"/><circle class="dot" cx="368" cy="190" r="18" fill="#4d8dff" opacity=".3"/>
+<text x="600" y="334" font-size="15" fill="#93a5cc" text-anchor="middle">No app owns your memory. Every app borrows it — with permission, and a citation.</text>
 </svg>

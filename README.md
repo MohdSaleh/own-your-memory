@@ -18,6 +18,23 @@
   <img src="assets/demo.svg" alt="Animated demo: ChatGPT saves a preference as entity CL-00005, Gemini and Claude recall it with a citation from your own memory store." width="100%">
 </p>
 
+<table>
+<tr>
+<td width="33%" align="center"><h3>🔑 You own the data</h3>Your Neon Postgres, your accounts.<br>Export Markdown or delete it any time.<br><strong>No memory cloud. No lock-in.</strong></td>
+<td width="33%" align="center"><h3>🧾 Cited, not vibes</h3>Stable entity IDs, status, confidence<br>and provenance on every memory.<br><strong>Apps cite what they used.</strong></td>
+<td width="33%" align="center"><h3>🛡️ Nothing silently becomes fact</h3>Coverage ledger + verify-before-commit.<br>Uncertain stays <em>Proposed</em>.<br><strong>Contradictions surface.</strong></td>
+</tr>
+</table>
+
+|  | Built-in app memory | Typical memory API | **own-your-memory** |
+| --- | --- | --- | --- |
+| Works across ChatGPT / Gemini / Claude | ✗ siloed per app | ~ via your own app code | **✓ one MCP URL** |
+| Who holds the data | the AI company | vendor cloud / your server | **your own database** |
+| Citations + provenance | ✗ opaque | partial | **✓ entity IDs + sources** |
+| Personal vs work separation | ✗ | namespaces you build | **✓ OAuth-scoped domains** |
+| Setup | — | API keys + integration | **1 click, free tier** |
+
+
 ---
 
 ## Contents
