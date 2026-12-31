@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">Animated demo: three AI apps sharing one memory</title>
+<desc id="d">ChatGPT saves a preference, Gemini recalls it, Claude cites it by entity ID — all through one owned memory store.</desc>
+<style>.bg{fill:#fff}.ink{fill:#0a0a0a}.mut{fill:#555}.card{fill:#f4f7ff;stroke:#d6e2ff}
+@media(prefers-color-scheme:dark){.bg{fill:#0d1117}.ink{fill:#f0f6fc}.mut{fill:#9fb3c8}.card{fill:#161b26;stroke:#26314a}}
+.dot{animation:travel 6s ease-in-out infinite}@keyframes travel{0%{transform:translate(0,0);opacity:0}8%{opacity:1}30%{transform:translate(430px,0)}45%{transform:translate(430px,0);opacity:1}55%{opacity:0}60%{transform:translate(430px,0);opacity:0}68%{opacity:1}92%{transform:translate(860px,0);opacity:1}100%{transform:translate(860px,0);opacity:0}}
+@media(prefers-reduced-motion:reduce){.dot{animation:none;opacity:1}}</style>
+<rect class="bg" width="1200" height="300" rx="20"/>
+<g font-family='Inter,Helvetica,Arial,sans-serif'>
+<rect class="card" x="40" y="70" width="300" height="150" rx="16"/>
+<text x="64" y="108" font-size="19" font-weight="800" class="ink">ChatGPT saves</text>
+<text x="64" y="142" font-size="16" class="mut">“I prefer short final answers.”</text>
+<rect x="64" y="162" width="180" height="32" rx="16" fill="#0047ff"/><text x="154" y="184" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">CL-00005 · Confirmed</text>
+<rect x="450" y="55" width="300" height="180" rx="16" fill="#0047ff"/>
+<text x="600" y="105" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">your memory</text>
+<text x="600" y="140" font-size="15" fill="#cfe0ff" text-anchor="middle">entities · links · provenance</text>
+<text x="600" y="168" font-size="15" fill="#cfe0ff" text-anchor="middle">personal / work domains</text>
+<text x="600" y="205" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">in YOUR database</text>
+<rect class="card" x="860" y="70" width="300" height="150" rx="16"/>
+<text x="884" y="108" font-size="19" font-weight="800" class="ink">Gemini / Claude recall</text>
+<text x="884" y="142" font-size="16" class="mut">Short answer, cited:</text>
+<text x="884" y="170" font-size="16" fill="#0047ff" font-weight="700">[CL-00005]</text>
+</g>
+<path d="M340 145 H450 M750 145 H860" stroke="#0047ff" stroke-width="3" stroke-dasharray="6 8"/>
+<circle class="dot" cx="340" cy="145" r="9" fill="#0047ff"/>
+<text x="600" y="278" font-family='Inter,Helvetica,Arial,sans-serif' font-size="15" class="mut" text-anchor="middle">Save once in one app → every connected AI knows it, with a citation.</text>
+</svg>
