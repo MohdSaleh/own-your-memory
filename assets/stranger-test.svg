@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-labelledby="t d">
+<title id="t">The Stranger Test</title><desc id="d">The same question asked to a familiar AI that knows you, and to a new AI that starts from zero. With own-your-memory connected, every new AI answers like the familiar one.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset=".55" stop-color="#0a1230"/><stop offset="1" stop-color="#101b4d"/></linearGradient>
+<radialGradient id="glow1" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2f6bff" stop-opacity=".5"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed" stop-opacity=".42"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4d8dff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#ffffff" opacity=".07"/></pattern>
+<style>
+.pulse{animation:p 3.2s ease-in-out infinite}@keyframes p{0%,100%{opacity:.3}50%{opacity:.95}}
+.dash{stroke-dasharray:5 7;animation:d 1.4s linear infinite}@keyframes d{to{stroke-dashoffset:-12}}
+@media(prefers-reduced-motion:reduce){.pulse,.dash{animation:none}}
+text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+</style></defs><rect width="1200" height="540" rx="28" fill="url(#bg)"/><rect width="1200" height="540" rx="28" fill="url(#grid)"/><ellipse cx="1020" cy="40" rx="400" ry="240" fill="url(#glow1)"/><ellipse cx="160" cy="540" rx="360" ry="220" fill="url(#glow2)"/>
+<text x="600" y="58" font-size="30" font-weight="800" fill="#ffffff" text-anchor="middle">The Stranger Test</text>
+<text x="600" y="90" font-size="17" fill="#93a5cc" text-anchor="middle">Same question. Same intelligence. Very different answers.</text>
+<rect x="330" y="112" width="540" height="52" rx="26" fill="#ffffff" opacity=".08" stroke="#ffffff" stroke-opacity=".22"/>
+<text x="600" y="145" font-size="18" font-weight="700" fill="#e6ecff" text-anchor="middle">&#8220;Draft my update for the team.&#8221;</text>
+<g>
+<rect x="56" y="196" width="516" height="252" rx="22" fill="#0d2b22" fill-opacity=".85" stroke="#34d399" stroke-opacity=".45"/>
+<circle cx="96" cy="234" r="8" fill="#34d399" class="pulse"/>
+<text x="116" y="241" font-size="19" font-weight="800" fill="#ffffff">Your familiar AI</text>
+<text x="532" y="241" font-size="13" font-weight="700" fill="#34d399" text-anchor="end">KNOWS YOU</text>
+<rect x="88" y="262" width="452" height="118" rx="16" fill="#ffffff" opacity=".07"/>
+<text x="112" y="296" font-size="17" fill="#e6ecff">Short and direct, like you prefer. Leads with</text>
+<text x="112" y="324" font-size="17" fill="#e6ecff">the website relaunch, names the owners,</text>
+<text x="112" y="352" font-size="17" fill="#e6ecff">ends with the decision you need Friday.</text>
+<text x="88" y="416" font-size="14" fill="#7ee2b8">Uses your preferences, project and decisions.</text>
+</g>
+<g>
+<rect x="628" y="196" width="516" height="252" rx="22" fill="#2b1418" fill-opacity=".85" stroke="#f87171" stroke-opacity=".4"/>
+<circle cx="668" cy="234" r="8" fill="#f87171" class="pulse"/>
+<text x="688" y="241" font-size="19" font-weight="800" fill="#ffffff">A brand-new AI</text>
+<text x="1104" y="241" font-size="13" font-weight="700" fill="#f87171" text-anchor="end">STARTS FROM ZERO</text>
+<rect x="660" y="262" width="452" height="118" rx="16" fill="#ffffff" opacity=".07"/>
+<text x="684" y="296" font-size="17" fill="#e6ecff">&#8220;Sure! Here is a generic update template.</text>
+<text x="684" y="324" font-size="17" fill="#e6ecff">Could you tell me your role, your project,</text>
+<text x="684" y="352" font-size="17" fill="#e6ecff">your audience and preferred tone?&#8221;</text>
+<text x="660" y="416" font-size="14" fill="#fca5a5">Smart model. Stranger to you. You re-teach everything.</text>
+</g>
+<text x="600" y="502" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Connect one memory, and every new AI answers like the familiar one.</text>
+</svg>

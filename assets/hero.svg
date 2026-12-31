@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" role="img" aria-labelledby="t d">
-<title id="t">own-your-memory — one private memory for every AI app</title>
+<title id="t">own-your-memory — teach once, every AI knows you</title>
 <desc id="d">ChatGPT, Gemini and Claude share cited memory entities stored in a database you own.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset=".55" stop-color="#0a1230"/><stop offset="1" stop-color="#101b4d"/></linearGradient>
@@ -27,8 +27,8 @@ text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <text x="100" y="80" font-size="13.5" font-weight="700" letter-spacing="2.2" fill="#c7d6ff">PRIVATE · MCP · OAUTH 2.1</text>
 <text x="62" y="168" font-size="67" font-weight="800" letter-spacing="-2" fill="url(#word)">own-your-</text>
 <text x="62" y="236" font-size="67" font-weight="800" letter-spacing="-2" fill="url(#accent)">memory</text>
-<text x="64" y="284" font-size="24" fill="#e6ecff">One private memory for <tspan font-weight="700" fill="#ffffff">every AI app</tspan>.</text>
-<text x="64" y="318" font-size="19" fill="#93a5cc">You own it, not the AI company.</text>
+<text x="64" y="284" font-size="24" fill="#e6ecff">Teach once. <tspan font-weight="700" fill="#ffffff">Every AI knows you.</tspan></text>
+<text x="64" y="318" font-size="19" fill="#93a5cc">Models change. Your memory shouldn't.</text>
 <g font-size="14.5" font-weight="700">
 <rect x="64" y="348" width="158" height="42" rx="21" fill="url(#accent)"/><text x="143" y="375" fill="#fff" text-anchor="middle">1-click deploy</text>
 <rect x="236" y="348" width="112" height="42" rx="21" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".25"/><text x="292" y="375" fill="#dbe6ff" text-anchor="middle">$0 free tier</text>

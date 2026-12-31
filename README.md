@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="own-your-memory — one private memory for every AI app. You own it, not the AI company." width="100%">
+  <img src="assets/hero.svg" alt="own-your-memory — teach once, every AI knows you. Models change, your memory shouldn't." width="100%">
 </p>
 
 <p align="center">
@@ -12,11 +12,37 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="MIT license"></a>
 </p>
 
-<p align="center"><strong>Save a fact once in ChatGPT. Gemini and Claude recall it — cited by ID — from a database only you own.</strong></p>
+<p align="center"><strong>Teach once. Every AI knows you.</strong><br>Models change. Your memory shouldn't.</p>
 
 <p align="center">
   <img src="assets/demo.svg" alt="Animated demo: ChatGPT saves a preference as entity CL-00005, Gemini and Claude recall it with a citation from your own memory store." width="100%">
 </p>
+
+## The Stranger Test
+
+<p align="center"><img src="assets/stranger-test.svg" alt="The Stranger Test: the same question to a familiar AI that knows you versus a brand-new AI that starts from zero. Connect one memory and every new AI answers like the familiar one." width="100%"></p>
+
+## Why this project exists
+
+Imagine you've used ChatGPT for a year. It knows your name, your job, your projects, and how you like answers written. Talking to it feels easy — it feels smart.
+
+Then a powerful new model launches in Claude, and everyone says it's better. You try it, but it knows nothing about you. Its answers feel generic. You spend days explaining yourself again, or you give up and go back. Next month another tool launches, and the same thing happens again.
+
+The new model wasn't worse. It was just a stranger. What made your old tool feel intelligent was never only the model — it was **memory**: everything it had learned about you over time.
+
+That memory is trapped inside one company's app. So you face a bad choice: stay locked into one tool forever, or lose everything your AI knows about you every time you switch. And AI is moving too fast for that — new tools and frontier models arrive every few months, and you should be free to try every one of them.
+
+**own-your-memory fixes this.** Your memory lives in your own private database — not inside ChatGPT, Claude, Gemini, or any other app. You connect that one memory to every AI tool you use. Teach once, and every tool knows you from the first message: your preferences, your decisions, your projects, with sources you can check and correct.
+
+<p align="center"><img src="assets/timeline.svg" alt="Timeline: ChatGPT, Claude, Gemini, the next frontier model and whatever launches next keep changing, while one memory you own continues underneath all of them." width="100%"></p>
+
+<p align="center"><img src="assets/passport.svg" alt="Your memory is the SIM, models are just phones: one portable memory stamped into ChatGPT, Gemini and Claude." width="100%"></p>
+
+> **Models change. Tools change. Your memory shouldn't.**
+> **Teach once. Every AI knows you.**
+
+Built on the [Substrate](https://github.com/danielmiessler/Substrate) entity model: 19 categories, one record per entity, explicit typed links, Markdown bodies. Memories are cited entities with stable IDs, status, confidence and provenance; uncertain extractions stay *Proposed*, contradictions surface instead of overwriting, and personal/work domains stay separate behind OAuth scopes.
+
 
 <table>
 <tr>
@@ -40,8 +66,9 @@
 ## Contents
 
 - [Deploy your own (one click, free)](#deploy-your-own-one-click-free)
+- [The Stranger Test](#the-stranger-test)
+- [Why this project exists](#why-this-project-exists)
 - [Try it / live setup](#try-it--live-setup)
-- [Why this exists](#why-this-exists)
 - [Features](#features)
 - [Preview gallery](#preview-gallery)
 - [Architecture](#architecture)
@@ -79,18 +106,6 @@ There is no shared public demo instance — by design. A memory server demo woul
 2. Open **`/setup`** on your URL — a live checklist (database, schema, admin code, signing secret) with your MCP URL and copy buttons.
 3. Connect one AI app read-only, ask it: *"Check what you know about me, then tell me how you should communicate with me. Cite your sources."*
 4. Save one preference, then ask a **different** AI app the same question. That's the whole product.
-
-## Why this exists
-
-Every AI app keeps its own memory of you — siloed, opaque, and lost when you switch. This project flips it:
-
-- **One store, every app.** ChatGPT, Gemini, Claude and coding agents read/write the same memory over MCP.
-- **You own the data.** It lives in *your* Neon Postgres, in *your* accounts. Export it as Markdown any time; delete it any time.
-- **Cited, not vibes.** Memories are entities with stable IDs (`CL-00005`), status, confidence and provenance. Apps cite the ID they used.
-- **Nothing silently becomes fact.** Uncertain extractions stay *Proposed* until verified. Contradictions surface instead of overwriting.
-- **Domains stay separate.** Personal and work memories have separate scopes; a new app starts read-only, personal-only.
-
-Built on the [Substrate](https://github.com/danielmiessler/Substrate) entity model: 19 categories, one record per entity, explicit typed links, Markdown bodies.
 
 ## Features
 
@@ -365,6 +380,28 @@ Yes — stdio MCP + SQLite locally, same entity semantics. The remote deployment
 
 </details>
 
+<details>
+<summary><strong>Isn't built-in memory enough?</strong></summary>
+
+Built-in memory works — until you switch. It lives inside one app, you can't see or correct everything it believes about you, and it doesn't travel to the next tool or frontier model. own-your-memory is the layer that survives switching: visible, cited, correctable, and yours.
+
+</details>
+
+<details>
+<summary><strong>Is this extra work for me?</strong></summary>
+
+Setup is one click and about 3 minutes. After that, your AI apps save and recall through the tools and paste-ready instructions in this README — you just talk to them as usual. The only new habit is approving each app once, with the scopes you choose.
+
+</details>
+
+<details>
+<summary><strong>Who can see my memory?</strong></summary>
+
+Only the apps you approve, only in the domains you tick. New approvals start read-only and personal-only; write, work-domain and admin access are explicit opt-ins. There is no shared instance and no third-party memory cloud — the database is in your own Neon account.
+
+</details>
+
+
 ## Roadmap
 
 - [ ] Token revocation endpoint + connected-apps admin page
@@ -373,6 +410,14 @@ Yes — stdio MCP + SQLite locally, same entity semantics. The remote deployment
 - [ ] Semantic recall via derived `pgvector` embeddings (index only, never canonical)
 - [ ] One-click templates for additional hosts (Railway / Render)
 - [ ] Expanded category registry support
+
+---
+
+<p align="center"><em>Models will keep changing. Tools will come and go.<br>
+Every frontier model you try next year will be a stranger — unless your memory is already there, waiting for it.<br>
+Teach once. Own what your AI knows about you.<br>
+<strong>Your memory should outlive every model.</strong></em></p>
+
 
 ## License
 
