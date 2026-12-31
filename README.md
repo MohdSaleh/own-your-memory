@@ -24,15 +24,11 @@
 
 ## Why this project exists
 
-Imagine you have used ChatGPT for a year. It knows your name, your role, your projects, and how you prefer answers to be written. Working with it feels effortless — it appears intelligent because it knows you.
+New AI tools and frontier models arrive every few months. Yet each new tool often feels worse than the one you already use — not because its model is weaker, but because it knows nothing about you.
 
-Then a powerful new model launches in Claude. You try it, but it knows nothing about you. Its answers are generic, and you must explain yourself again — or return to your previous tool. Next month, another tool launches, and the cycle repeats.
+Your current tool feels intelligent partly because of **memory**: your role, projects, preferences, and past decisions, accumulated over time. That memory is trapped inside one company's application. Switching means losing it and teaching the next tool from zero — so you either stay locked in, or start again.
 
-The new model is not necessarily worse. It is simply unfamiliar with you. What made your previous tool feel intelligent was not the model alone — it was **memory**: everything it had learned about you over time.
-
-That memory remains inside one company's application. This creates an unnecessary trade-off: remain with a single tool, or lose accumulated context every time you switch. As new tools and frontier models arrive every few months, you should be free to evaluate each one without starting again.
-
-**own-your-memory addresses this.** Your memory resides in your own private database — not inside ChatGPT, Claude, Gemini, or any other application. Connect that single memory store to every AI tool you use. Teach once, and each tool knows you from the first message: your preferences, decisions, and projects, with sources you can inspect and correct.
+**own-your-memory** moves that memory into your own private database and connects it, via MCP, to ChatGPT, Claude, Gemini, and future tools. Teach once; every tool starts with the same understanding, and each can be judged on capability alone.
 
 <p align="center"><img src="assets/timeline.svg" alt="Timeline: ChatGPT, Claude, Gemini, the next frontier model and whatever launches next keep changing, while one memory you own continues underneath all of them." width="100%"></p>
 
